@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<title> Calculator ni Mary Mae</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="calculator">
+<div class="display-section">
+<div class="top-bar">
+<button class="mode-btn" id="modeBtn">Sci Mode</button>
+<button class="deg-btn" id="degBtn">Calc Mode</button>
+</div>
+<div class="operation" id="expression">0</div>
+<div class="result" id="result">=0</div>
+<!-- Wave divider -->
+<svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100"><path fill="#5b3e96" fill-opacity="1" d="M0,64L80,58.7C160,53,320,43,480,58.7C640,75,800,117,960,117.3C1120,117,1280,75,1360,53.3L1440,32L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path></svg>
+</div>
+
+<div class="sci-keys" id="sci-keys">
+<div class="key sci" data-func="sin">sin</div>
+<div class="key sci" data-func="cos">cos</div>
+<div class="key sci" data-func="tan">tan</div>
+<div class="key sci" data-func="sqrt">√</div>
+<div class="key sci" data-func="ln">ln</div>
+<div class="key sci" data-func="log">log</div>
+<div class="key sci" data-func="pi">π</div>
+<div class="key sci" data-func="e">e</div>
+</div>
+
+<div class="keys" id="keys">
+<div class="key op red" data-action="clearAll">AC</div>
+<div class="key op" data-action="back">⌫</div>
+<div class="key op" data-value="/">÷</div>
+<div class="key op" data-value="*">×</div>
+
+
+<div class="key" data-value="7">7</div>
+<div class="key" data-value="8">8</div>
+<div class="key" data-value="9">9</div>
+<div class="key op" data-value="-">−</div>
+
+
+<div class="key" data-value="4">4</div>
+<div class="key" data-value="5">5</div>
+<div class="key" data-value="6">6</div>
+<div class="key op" data-value="+">+</div>
+
+
+<div class="key" data-value="1">1</div>
+<div class="key" data-value="2">2</div>
+<div class="key" data-value="3">3</div>
+<div class="key equals" data-action="equals">=</div>
+
+
+<div class="key" data-value="%">%</div>
+<div class="key" data-value="0">0</div>
+<div class="key" data-value=".">.</div>
+</div>
+</div>
+
+
+<script src="functions.js"></script>
+</body>
+</html>
